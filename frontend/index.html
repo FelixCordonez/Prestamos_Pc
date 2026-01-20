@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Préstamo de Computadoras - ESPOCH Sede Orellana</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/bootstrap-override.css">
+    <link rel="stylesheet" href="css/roles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Fondo con carrusel de imágenes -->
+    <div class="slideshow-container">
+        <div class="mySlides fade">
+            <div class="slide-image" id="slide1"></div>
+        </div>
+        <div class="mySlides fade">
+            <div class="slide-image" id="slide2"></div>
+        </div>
+        <div class="mySlides fade">
+            <div class="slide-image" id="slide3"></div>
+        </div>
+        <div class="mySlides fade">
+            <div class="slide-image" id="slide4"></div>
+        </div>
+    </div>
+
+    <!-- Página de Login -->
+    <div class="login-container" id="login-page">
+        <div class="login-box">
+            <div class="logo-login">
+                <h2>Préstamo de Computadoras</h2>
+                <p>ESPOCH Sede Orellana</p>
+            </div>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="username">Correo Institucional</label>
+                    <input type="email" id="username" class="form-control" 
+                           placeholder="usuario@espoch.edu.ec" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" class="form-control" 
+                           placeholder="Ingrese su contraseña" required>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">
+                    Iniciar Sesión
+                </button>
+                <div class="login-links">
+                    <a href="#" id="forgot-password">¿Olvidó su contraseña?</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Dashboard Principal -->
+    <!-- Reemplazar la sección del dashboard con esta estructura -->
+<div id="dashboard" class="hidden">
+    <header class="bg-dark text-white">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center py-3">
+                <div>
+                    <h4 class="mb-0">Préstamo de Computadoras - ESPOCH</h4>
+                    <small class="text-muted" id="user-role">Rol: Estudiante</small>
+                </div>
+                <div class="d-flex align-items-center">
+                    <div class="me-3 text-end">
+                        <span id="user-welcome" class="d-block">Bienvenido, Usuario</span>
+                        <small class="text-muted" id="user-email"></small>
+                    </div>
+                    <button class="btn btn-outline-light btn-sm" id="logout-btn">
+                        <i class="fas fa-sign-out-alt"></i> Cerrar Sesión
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegación lateral para escritorio, superior para móvil -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav nav-menu">
+                    <!-- Menú cargado dinámicamente por JavaScript -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container-fluid py-4">
+        <!-- Contenedor principal de contenido dinámico -->
+        <div id="page-container">
+            <!-- Las páginas se crearán dinámicamente aquí -->
+        </div>
+    </main>
+
+    <!-- Footer con información de rol -->
+    <footer class="bg-dark text-white py-3 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">ESPOCH Sede Orellana &copy; 2024</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0" id="footer-role">
+                        Sistema de Préstamos - 
+                        <span id="current-role-display">Estudiante</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+    <script src="js/app.js"></script>
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

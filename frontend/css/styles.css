@@ -1,0 +1,354 @@
+.slideshow-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.mySlides {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.slide-image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: fadeIn 1.5s ease-in;
+}
+
+/* Imágenes backgrownd */
+#slide1 {
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                     url('https://sedeorellana.espoch.edu.ec/wp-content/uploads/2022/03/FrenteCampusCentro.22.fw_-1024x502.png');
+}
+
+#slide2 {
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                     url('https://sedeorellana.espoch.edu.ec/wp-content/uploads/2022/03/Campus-Norte-1024x534.png');
+}
+
+#slide3 {
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                     url('https://sedeorellana.espoch.edu.ec/wp-content/uploads/2022/03/juliocesar_front.fw_-1024x509.png');
+}
+
+#slide4 {
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                     url('https://scontent.fuio3-1.fna.fbcdn.net/v/t1.6435-9/46837542_2049135751810427_400825890163916800_n.png?_nc_cat=101&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=qOU47gfsKocQ7kNvwEUQn5y&_nc_oc=AdlZrIN6ru3OlQ0kSDMydR7uJQwU-4jp3iUO0Fm7EMhb57XOOyJ0ITcChjVecYhW_y0&_nc_zt=23&_nc_ht=scontent.fuio3-1.fna&_nc_gid=JNq3-fVo1t4b6HyAKpYO6w&oh=00_AfgQxLMsw0gtgcGBt2cMdtZVOMUEqg8GzbBIFKTS3xax4A&oe=69435E55');
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 2.5s;
+}
+
+@keyframes fade {
+    from {opacity: .6}
+    to {opacity: 1}
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Login Box */
+.login-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    height: 100vh;
+    position: relative;
+    z-index: 1;
+    padding: 40px;
+}
+
+.login-box {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    width: 100%;
+    max-width: 380px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    margin-bottom: 100px;
+    margin-right: 40px;
+    animation: slideInUp 0.8s ease-out;
+}
+
+@keyframes slideInUp {
+    from {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.logo-login {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo-login h2 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.logo-login p {
+    color: #c0392b;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.login-links {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.login-links a {
+    color: #057735;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.login-links a:hover {
+    text-decoration: underline;
+}
+
+/* formulario */
+.form-control {
+    background-color: rgba(255,255,255,0.9);
+    border: 1px solid #ddd;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    background-color: white;
+    border-color: #c0392b;
+    box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.1);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #c0392b, #e74c3c); 
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(192, 57, 43, 0.4);
+}
+
+/* Header del dashboard  */
+header {
+    background: linear-gradient(135deg, #c0392b, #e74c3c);
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Navegación */
+nav {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    padding: 12px 0;
+}
+
+.nav-menu li a:hover {
+    background-color: #c0392b;
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+    .login-container {
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+    
+    .login-box {
+        margin: 0;
+        max-width: 100%;
+    }
+    
+    .logo-login h2 {
+        font-size: 20px;
+    }
+    
+    .logo-login p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-container {
+        padding: 10px;
+    }
+    
+    .login-box {
+        padding: 20px;
+    }
+}
+
+
+/* Navegación */
+.nav-menu li a {
+    color: white !important;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.nav-menu li a:hover {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+/* white color fot title */
+#dashboard-home h2 {
+    color: white !important;
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    margin-bottom: 20px !important;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* titulos color blanco */
+.page-content h2 {
+    color: white !important;
+    font-size: 28px !important;
+    font-weight: 600 !important;
+    margin-bottom: 20px !important;
+}
+
+/* Los h3 color blanco */
+.page-content h3 {
+    color: white !important;
+    font-weight: 600 !important;
+}
+
+/* ========================================
+   FIX: Números en dashboard - color negro
+   ======================================== */
+   
+/* Los números dentro de las tarjetas del dashboard deben ser visibles */
+.card-body .card-text {
+    color: #333 !important;
+    font-weight: 700;
+}
+
+/* Específicamente para los números en h2 dentro de las tarjetas */
+.card-body h2.card-text {
+    color: #333 !important;
+    font-weight: 700;
+}
+
+/* Asegurar que los números en el dashboard no hereden el color blanco */
+.page-content .card-body .card-text {
+    color: #333 !important;
+}
+
+/* Para las tablas en el dashboard, asegurar texto visible */
+.page-content .table,
+.page-content .table th,
+.page-content .table td {
+    color: #333 !important;
+}
+
+/* Texto de las tarjetas visible */
+.card-title,
+.card-text {
+    color: #333 !important;
+}
+
+/* frontend/css/buttons.css - Agregar a styles.css */
+
+/* Estilos para modales */
+.modal-content {
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    border-radius: 15px 15px 0 0;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+/* Estilos para tablas */
+.table {
+    background-color: rgba(255,255,255,0.95);
+}
+
+.table thead th {
+    background-color: #34495e;
+    color: white;
+    border-bottom: 2px solid #2c3e50;
+}
+
+/* Estilos para botones en tablas */
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+/* Estilos para formularios en modales */
+.form-control:focus {
+    border-color: #c0392b;
+    box-shadow: 0 0 0 0.25rem rgba(192, 57, 43, 0.25);
+}
+
+/* Estilos para badges */
+.badge {
+    font-size: 0.8em;
+    padding: 0.35em 0.65em;
+}
+
+/* Estilos para tarjetas en dashboard */
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Estilos para progreso */
+.progress {
+    background-color: #ecf0f1;
+    border-radius: 10px;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg, #3498db, #2ecc71);
+    border-radius: 10px;
+}
